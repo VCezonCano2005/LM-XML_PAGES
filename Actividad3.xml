@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/css" href="Actividad4.css"?>
+<cd>
+
+    <cabecera>
+     <portada>
+     </portada>
+    <informacion_general>
+        <artista componentes="1">AC/DC</artista>
+        <titulo>Back in Black</titulo>
+        <sello>Atlantic Records</sello>
+        <referencia>SD 16018</referencia>
+        <anio>1980</anio>
+        <pais>Australia</pais>
+        <formato tipo="CD">Album</formato>
+        <genero>Hard Rock</genero>
+        <estilo>Rock, Heavy Rock</estilo>
+        <observaciones>Primer álbum tras la muerte de Bon Scott. Producido por Robert John "Mutt" Lange.</observaciones>
+    </informacion_general>
+    </cabecera>
+
+    <contenido>
+        <disco numero="1">
+            <cancion pista="1" duracion="04:14">
+                <titulo>Hells Bells</titulo>
+            </cancion>
+            <cancion pista="2" duracion="03:30">
+                <titulo>Shoot to Thrill</titulo>
+            </cancion>
+            <cancion pista="3" duracion="03:34">
+                <titulo>What Do You Do for Money Honey</titulo>
+            </cancion>
+            <cancion pista="4" duracion="04:15">
+                <titulo>Givin' the Dog a Bone</titulo>
+            </cancion>
+            <cancion pista="5" duracion="03:30">
+                <titulo>Let Me Put My Love Into You</titulo>
+            </cancion>
+            <cancion pista="6" duracion="04:15">
+                <titulo>Back in Black</titulo>
+            </cancion>
+            <cancion pista="7" duracion="04:26">
+                <titulo>You Shook Me All Night Long</titulo>
+            </cancion>
+            <cancion pista="8" duracion="03:58">
+                <titulo>Have a Drink on Me</titulo>
+            </cancion>
+            <cancion pista="9" duracion="04:15">
+                <titulo>Shake a Leg</titulo>
+            </cancion>
+            <cancion pista="10" duracion="04:07">
+                <titulo>Rock and Roll Ain't Noise Pollution</titulo>
+            </cancion>
+        </disco>
+    </contenido>
+</cd>
